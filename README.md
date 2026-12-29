@@ -1,6 +1,12 @@
-# Weather station on ATmega328P
+# ATmega328P · Environmental Monitoring Station
 
 An Arduino weather station combines temperature, humidity, pressure, rain and gas sensor readings on a character LCD. The firmware also handles an infrared remote and a buzzer.
+
+**Technology stack** · Arduino C++, ATmega328P, SPI, I²C, Adafruit BMP280, DHT, MQ135, IRremote
+
+## How it works
+
+The controller reads environmental sensors through several interfaces and presents the measurements on a common display. Follow one value, such as pressure, from the BMP280 driver to the LCD to see how sensor data reaches the user.
 
 ## Sensor interfaces
 
